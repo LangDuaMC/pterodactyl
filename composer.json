@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": "~8.3.37 || ~8.4.28 || ^8.5.13",
         "ext-json": "*",
         "ext-mbstring": "*",
         "ext-pdo": "*",
@@ -38,7 +38,7 @@
         "league/flysystem-aws-s3-v3": "^3.30.1",
         "league/flysystem-memory": "^3.29.0",
         "matriphe/iso-639": "~2.0",
-        "phpseclib/phpseclib": "^3.0.47",
+        "phpseclib/phpseclib": "^3.0.52",
         "pragmarx/google2fa": "~8.0.3",
         "predis/predis": "^3.3.0",
         "prologue/alerts": "^1.4.0",
@@ -60,10 +60,10 @@
         "itsgoingd/clockwork": "^5.3",
         "larastan/larastan": "^3.8",
         "mockery/mockery": "^1.6",
-        "nunomaduro/collision": "^8.5",
+        "nunomaduro/collision": "^8.9",
         "phpstan/phpstan": "^2.1",
         "phpstan/phpstan-webmozart-assert": "^2.0",
-        "phpunit/phpunit": "^11.0",
+        "phpunit/phpunit": "^11.5",
         "spatie/laravel-ignition": "^2.9"
     },
     "autoload": {
@@ -105,7 +105,7 @@
         "preferred-install": "dist",
         "sort-packages": true,
         "platform": {
-            "php": "8.3.0"
+            "php": "8.3.37"
         }
     },
     "minimum-stability": "stable",

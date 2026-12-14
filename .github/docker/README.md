@@ -1,6 +1,11 @@
 # Pterodactyl Panel - Docker Image
 This is a ready to use Docker image for the panel. The image runs FrankenPHP/Caddy for HTTP, plus supervised queue and scheduler workers.
 
+Rebuild and replace existing Panel containers to pick up the patched PHP runtime. The
+image uses PHP 8.3.37 and disables PHP's session upload progress tracking. For a host
+installation, update the PHP runtime that serves HTTP to PHP 8.3.37, 8.4.28, 8.5.13,
+or a later patch release in a supported branch, then restart the web and queue workers.
+
 ## Requirements
 This docker image requires some additional software to function. The software can either be provided in other containers (see the [docker-compose.yml](https://github.com/pterodactyl/panel/blob/develop/docker-compose.example.yml) as an example) or as existing instances.
 
@@ -21,7 +26,7 @@ docker exec -it <container id> php artisan p:user:make
 ```
 If you are using docker compose use
 ```
-docker-compose exec panel php artisan p:user:make
+docker compose exec panel php artisan p:user:make
 ```
 
 ## Environment Variables

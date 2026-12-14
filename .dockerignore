@@ -1,0 +1,13 @@
+.git
+.env*
+!.env.example
+data
+node_modules
+vendor
+public/build
+public/icons
+public/hot
+bootstrap/cache/*.php
+storage/framework
+storage/logs
+graphify-out

@@ -7,8 +7,10 @@ COPY . ./
 RUN bun run build:production
 
 # Stage 1: FrankenPHP runtime.
-FROM --platform=$TARGETOS/$TARGETARCH dunglas/frankenphp:1-php8.3-alpine
+FROM --platform=$TARGETOS/$TARGETARCH dunglas/frankenphp:1-php8.3-alpine@sha256:f8e02d2c89026effadd48b47d781957fb55b1734e71757afbcc7347ada6ffe20
 WORKDIR /app
+
+RUN printf '%s\n' 'session.upload_progress.enabled = Off' > "$PHP_INI_DIR/conf.d/99-panel-security.ini"
 
 # System deps + PHP extensions (cached until these lines change).
 RUN apk add --no-cache bash ca-certificates curl git mariadb-client netcat-openbsd supervisor tar unzip \
